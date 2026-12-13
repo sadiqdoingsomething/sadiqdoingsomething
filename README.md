@@ -100,7 +100,9 @@ Counted from my 5 public repositories by primary language (14 Dec 2026). It's a 
 </div>
 
 
-![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sadiqdoingsomething&theme=github-dark&bg_color=050608&color=69F0AE&line=00C853&point=FFD54F&area=true&hide_border=true)
+![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sadiqdoingsomething&theme=github_dark)
+
+![Productive time](https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sadiqdoingsomething&theme=github_dark&utcOffset=6)
 
 ---
 
@@ -124,7 +126,7 @@ GitHub READMEs can't run JavaScript, so everything moving here is an animated SV
 
 - **Banner, terminal, quest, language card** — hand-built SVGs in `assets/`, animated with SMIL
 - **Typing line** — rendered live by readme-typing-svg
-- **Streak, stats, activity** — live images, refreshed on every view
+- **Streak, stats, summary cards** — live images, refreshed on every view
 - **Snake** — `.github/workflows/snake.yml` regenerates it daily from the contribution grid
 
 </details>
