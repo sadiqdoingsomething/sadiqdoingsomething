@@ -10,7 +10,9 @@
 
 </div>
 
----
+![Terminal — whoami](assets/terminal.svg)
+
+![divider](assets/divider.svg)
 
 ### 👋 About me
 
@@ -36,6 +38,23 @@ I like backend problems where the answer has to be exactly right. Most of my pro
 
 ---
 
+
+### 🧾 The proof ledger
+
+Most profiles list skills. Mine lists counts — every number below was run, not claimed.
+
+| Check | Result |
+| --- | --- |
+| Night Watch sample replay, live | **7 / 7** |
+| Night Watch edge cases, live | **30 / 30** |
+| NoticeLedger deadlines found | **11** |
+| NoticeLedger conflicts flagged | **3** |
+| NoticeLedger invented dates | **0** |
+| Regret-Proof Santa tests | **40 / 40** |
+| Old CP solutions cleaned, duplicates removed | **315** |
+
+![divider](assets/divider.svg)
+
 ### 🛠️ What I'm working with
 
 <div align="center">
@@ -57,6 +76,11 @@ I like backend problems where the answer has to be exactly right. Most of my pro
 
 ---
 
+
+### 🗺️ The long quest
+
+![The long quest — CP, hackathons, cybersecurity](assets/quest.svg)
+
 ### 📈 My repositories, by language
 
 ![Repositories by primary language — Python 60%, C 20%, no language set 20%](assets/languages.svg)
@@ -75,6 +99,9 @@ Counted from my 5 public repositories by primary language (14 Dec 2026). It's a 
 
 </div>
 
+
+![Activity graph](https://github-readme-activity-graph.vercel.app/graph?username=sadiqdoingsomething&theme=github-dark&bg_color=050608&color=69F0AE&line=00C853&point=FFD54F&area=true&hide_border=true)
+
 ---
 
 ### 🐍 Watch the snake eat my contributions
@@ -86,6 +113,21 @@ Counted from my 5 public repositories by primary language (14 Dec 2026). It's a 
 </div>
 
 ---
+
+
+<details>
+<summary><b>💡 How this page stays alive</b></summary>
+
+<br>
+
+GitHub READMEs can't run JavaScript, so everything moving here is an animated SVG or a live image:
+
+- **Banner, terminal, quest, language card** — hand-built SVGs in `assets/`, animated with SMIL
+- **Typing line** — rendered live by readme-typing-svg
+- **Streak, stats, activity** — live images, refreshed on every view
+- **Snake** — `.github/workflows/snake.yml` regenerates it daily from the contribution grid
+
+</details>
 
 <div align="center">
 
