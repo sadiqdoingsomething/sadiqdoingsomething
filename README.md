@@ -57,6 +57,14 @@ I like backend problems where the answer has to be exactly right. Most of my pro
 
 ---
 
+### 📈 My repositories, by language
+
+![Repositories by primary language — Python 60%, C 20%, no language set 20%](assets/languages.svg)
+
+Counted from my 5 public repositories by primary language (14 Dec 2026). It's a share of repos, not a skill rating — Python leads because my hackathon services are Python. My C++ practice lives in a private repo, so it doesn't show here.
+
+---
+
 ### 📊 GitHub, live
 
 <div align="center">
