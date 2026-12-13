@@ -1,6 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180">
-  <rect width="1000" height="180" fill="#0B0F17"/>
-  <rect x="0" y="176" width="1000" height="4" fill="#006A4E"/>
-  <text x="48" y="82" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" fill="#F2F5F3">Ahnaf Sadiq</text>
-  <text x="50" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#9FB3A8">CSE undergraduate @SUST · Python &amp; C++ · Competitive programming</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050608"/>
+      <stop offset="0.55" stop-color="#0B1420"/>
+      <stop offset="1" stop-color="#06231B"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#00C853"/>
+      <stop offset="0.5" stop-color="#00B0FF"/>
+      <stop offset="1" stop-color="#7C4DFF"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="260" fill="url(#bg)"/>
+  <g fill="#00E5FF" opacity="0.55">
+    <circle cx="90" cy="40" r="2.5"><animate attributeName="cy" values="40;210;40" dur="9s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.2;0.8;0.2" dur="9s" repeatCount="indefinite"/></circle>
+    <circle cx="210" cy="190" r="2"><animate attributeName="cy" values="190;50;190" dur="11s" repeatCount="indefinite"/></circle>
+    <circle cx="860" cy="60" r="3"><animate attributeName="cy" values="60;220;60" dur="10s" repeatCount="indefinite"/></circle>
+    <circle cx="940" cy="200" r="2"><animate attributeName="cy" values="200;70;200" dur="8s" repeatCount="indefinite"/></circle>
+    <circle cx="760" cy="120" r="1.8"><animate attributeName="cx" values="760;820;760" dur="7s" repeatCount="indefinite"/></circle>
+    <circle cx="140" cy="120" r="1.8"><animate attributeName="cx" values="140;90;140" dur="7s" repeatCount="indefinite"/></circle>
+  </g>
+  <g stroke="#00C853" stroke-width="1" opacity="0.18">
+    <path d="M0 210 L240 150 L430 195 L660 120 L1000 175" fill="none"/>
+    <path d="M0 70 L300 110 L560 55 L1000 95" fill="none"/>
+  </g>
+  <text x="500" y="108" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#F5F7FA">Ahnaf Sadiq</text>
+  <text x="500" y="152" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="23" fill="#B8C4CE">CSE undergraduate @SUST · Sylhet, Bangladesh</text>
+  <text x="500" y="190" text-anchor="middle" font-family="Consolas, monospace" font-size="19" fill="#69F0AE">Python · C++ · Competitive Programming · Hackathons</text>
+  <rect x="0" y="254" width="1000" height="6" fill="url(#accent)"/>
 </svg>
