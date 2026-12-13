@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="330" viewBox="0 0 1000 330">
+  <rect width="1000" height="330" rx="16" fill="#0A0F0D"/>
+  <rect width="1000" height="44" rx="16" fill="#121A16"/>
+  <circle cx="34" cy="22" r="8" fill="#FF5F57"/><circle cx="62" cy="22" r="8" fill="#FEBC2E"/><circle cx="90" cy="22" r="8" fill="#28C840"/>
+  <text x="500" y="29" text-anchor="middle" font-family="Consolas, monospace" font-size="16" fill="#8FA398">ahnaf@sust: ~/whoami</text>
+  <g font-family="Consolas, monospace" font-size="20">
+    <text x="44" y="92" fill="#69F0AE">$ whoami</text>
+    <text x="44" y="128" fill="#EDE7DA">Ahnaf Sadiq — CSE undergraduate @SUST, Sylhet</text>
+    <text x="44" y="172" fill="#69F0AE">$ cat current_focus.txt</text>
+    <text x="44" y="208" fill="#EDE7DA">backends that stay correct · CP in C++ · hackathons</text>
+    <text x="44" y="252" fill="#69F0AE">$ ./run_edge_cases --all</text>
+    <text x="44" y="288" fill="#FFD54F">late ✓  duplicate ✓  out-of-order ✓  conflict ✓  invented ✗</text>
+  </g>
+  <rect x="760" y="272" width="12" height="24" fill="#69F0AE"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
