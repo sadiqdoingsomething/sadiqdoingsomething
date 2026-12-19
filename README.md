@@ -18,11 +18,12 @@
 
 I'm **Ahnaf Sadiq**, a CSE undergraduate at **Shahjalal University of Science and Technology (SUST), Sylhet**. I completed my HSC in Science at Dhaka Residential Model College, and I still have a soft spot for maths, physics, and chemistry.
 
-I like backend problems where the answer has to be exactly right. Most of my projects are about fixed rules, edge cases, and tests I can count — late events, duplicate events, conflicting notices, gifts that should never be picked.
+I like backend problems where the answer has to be exactly right. Most of my projects are about fixed rules, edge cases, and tests I can count — late events, duplicate events, conflicting notices, gifts that should never be picked, and student weeks that cannot fit without cutting sleep.
 
 - 🎓 **SUST CSE** — undergraduate, Sylhet
 - 🧩 **Competitive programming** — C++ on Codeforces and CSES, aiming for IUPC / ICPC with an SUST team
-- 🏆 **Hackathons** — led Error404-Experience-Not-Found in the RUET preliminary; solo entries in SourceHacks V1 and AI Sprouts
+- 🏆 **Hackathons** — led Error404-Experience-Not-Found in the RUET preliminary; solo entries in SourceHacks V1, AI Sprouts, and Ryze Hacks 2026
+- 📚 **Private tutor** — Physics, Chemistry, Maths, and ICT for classes 8–12, since 2024
 - 🐧 **Daily driver** — Fedora, because breaking my own setup teaches me things
 
 ---
@@ -31,6 +32,7 @@ I like backend problems where the answer has to be exactly right. Most of my pro
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**FeasibleWeek**](https://github.com/sadiqdoingsomething/feasibleweek) · [Live](https://feasibleweek.onrender.com) · [Devpost](https://devpost.com/software/feasibleweek) | Proves whether a student's week can fit without cutting sleep, gives the exact shortfall, and re-solves ranked fixes. Demo week: **20.0h needed, 15.0h available, 5.0h short** — sleep stays protected. | Python · OR-Tools CP-SAT · TypeScript |
 | [**Night Watch**](https://github.com/sadiqdoingsomething/night-watch) · [Live](https://night-watch-b278.onrender.com) | Fraud-checking service for a fictional bank, built from plain-English rules. Balances stay correct under late, duplicate, and out-of-order events. Sample replay **7/7**, 30 edge cases run live. | Python stdlib · Docker · Render |
 | [**NoticeLedger**](https://github.com/sadiqdoingsomething/notice-ledger) · [Live](https://notice-ledger.onrender.com) · [Devpost](https://devpost.com/software/noticeledger) | Reads messy university notices and lists deadlines, each with its exact source line. Conflicts flagged, never silently resolved. **11 deadlines, 3 conflicts, 0 invented dates.** | Python · FastAPI |
 | [**Regret-Proof Santa**](https://github.com/sadiqdoingsomething/regret-proof-santa) · [Live](https://regret-proof-santa.onrender.com) · [Devpost](https://devpost.com/software/regret-proof-santa-santa-s-workshop-gift-finder) | Bad gifts removed by fixed rules first, then three elves argue and Santa picks with reasons. Same input, same answer. **40 tests.** | Python · FastAPI · Docker |
@@ -45,6 +47,8 @@ Most profiles list skills. Mine lists counts — every number below was run, not
 
 | Check | Result |
 | --- | --- |
+| FeasibleWeek tests | **315 Python + 40 Vitest** |
+| FeasibleWeek demo shortfall, sleep protected | **5.0h exact** |
 | Night Watch sample replay, live | **7 / 7** |
 | Night Watch edge cases, live | **30 / 30** |
 | NoticeLedger deadlines found | **11** |
@@ -83,9 +87,9 @@ Most profiles list skills. Mine lists counts — every number below was run, not
 
 ### 📈 My repositories, by language
 
-![Repositories by primary language — Python 60%, C 20%, no language set 20%](assets/languages.svg)
+![Repositories by primary language — Python 50%, TypeScript 17%, C 17%, no language set 17%](assets/languages.svg)
 
-Counted from my 5 public repositories by primary language (14 Dec 2026). It's a share of repos, not a skill rating — Python leads because my hackathon services are Python. My C++ practice lives in a private repo, so it doesn't show here.
+Counted from my 6 public repositories by primary language (19 Dec 2026; percentages rounded). It's a share of repos, not a skill rating — Python leads because my hackathon services are Python. My C++ practice lives in a private repo, so it doesn't show here.
 
 ---
 
